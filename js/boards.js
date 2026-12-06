@@ -174,7 +174,10 @@ function render() {
       guideSearch(),
       h('button', { class: 'btn with-icon', onclick: () => onTour(), title: t('A one-minute look around, on a sample board') }, icon('player-play'), t('Take the tour')),
       h('span', {}, t('New here? The user guide shows what each tool can do.'))),
-    h('p', { class: 'launcher-copy' }, `© ${new Date().getFullYear()} arkdein · 杏坛 · ClassroomBoard`),
+    h('p', { class: 'launcher-copy' },
+      `© ${new Date().getFullYear()} `,
+      h('a', { class: 'ad-mark', href: 'https://arkdein.github.io/', target: '_blank', rel: 'noopener', html: '<svg viewBox="10 7 80 80" width="14" height="14" aria-hidden="true" focusable="false"><mask id="ad-m" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="50" cy="20" r="16"/><circle cx="76" cy="65" r="16"/><circle cx="24" cy="65" r="16"/></mask><circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="10" mask="url(#ad-m)"/><circle cx="50" cy="50" r="7" fill="currentColor"/><circle cx="50" cy="20" r="12" fill="#B33A2E"/><circle cx="76" cy="65" r="12" fill="#1F4E8C"/><circle cx="24" cy="65" r="12" fill="#4E9A7A"/></svg><span>元鼎 · arkdein</span>' }),
+      ' · 杏坛 · ClassroomBoard'),
   ));
 }
 
